@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Car Service</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        /* Custom scrollbar for dark theme */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0c0a09; }
+        ::-webkit-scrollbar-thumb { background: #292524; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #44403c; }
+        /* Date/Time picker dark mode overrides */
+        ::-webkit-calendar-picker-indicator { filter: invert(1); opacity: 0.5; cursor: pointer; }
+    </style>
+</head>
+<body class="bg-stone-950 text-white antialiased overflow-x-hidden relative min-h-screen selection:bg-white selection:text-black">
+
+    <!-- Background Layer -->
+    <div class="fixed inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0be2?q=80&amp;w=2070&amp;auto=format&amp;fit=crop" alt="Premium Service Background" class="w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-stone-950/70 backdrop-blur-[2px]"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent to-stone-950/50"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="relative z-50 flex items-center justify-between px-6 py-5 w-full max-w-7xl mx-auto">
+        <button class="text-white/90 hover:text-white transition-colors" aria-label="Menu">
+            <iconify-icon icon="solar:hamburger-menu-bold-duotone" width="28"></iconify-icon>
+        </button>
+        
+        <div class="flex flex-col items-center">
+            <!-- Custom Abstract Logo Graphic -->
+            <div class="flex items-end gap-1 mb-1.5 h-6 opacity-90">
+                <div class="w-1 h-5 bg-white rounded-t-sm"></div>
+                <div class="w-1 h-3 bg-white/60 rounded-t-sm"></div>
+                <div class="w-1 h-6 bg-white rounded-t-sm"></div>
+                <div class="w-1 h-4 bg-white/60 rounded-t-sm"></div>
+                <div class="w-1 h-5 bg-white rounded-t-sm"></div>
+            </div>
+            <h1 class="text-lg font-medium tracking-[0.25em] uppercase text-white/90">Luxura</h1>
+            <p class="text-xs tracking-[0.15em] text-white/50 uppercase mt-0.5">Global Chauffeur Network</p>
+        </div>
+
+        <button class="text-white/90 hover:text-white transition-colors" aria-label="Search">
+            <iconify-icon icon="solar:magnifer-bold-duotone" width="28"></iconify-icon>
+        </button>
+    </header>
+
+    <!-- Main Hero Content -->
+    <main class="relative z-10 flex flex-col items-center pt-20 pb-32 px-4 text-center min-h-screen">
+        
+        <!-- Top Status Tag -->
+        <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-full px-5 py-2 text-sm font-medium tracking-wide text-white/80 mb-10 max-w-2xl shadow-xl">
+            EXECUTIVE TRANSPORT, ELITE FLEET &amp; BESPOKE ITINERARIES
+        </div>
+
+        <!-- Main Typography Heading -->
+        <div class="flex flex-col items-center mb-12">
+            <div class="relative inline-block pb-1 mb-1">
+                <h2 class="text-5xl md:text-7xl lg:text-8xl font-semibold tracking-tight uppercase text-white drop-shadow-sm">Luxura</h2>
+                <!-- Underline Accent -->
+                <div class="absolute bottom-0 left-[15%] right-[15%] h-0.5 bg-zinc-300 rounded-full opacity-80"></div>
+            </div>
+            <h2 class="text-5xl md:text-7xl lg:text-8xl font-semibold tracking-tight uppercase text-white drop-shadow-sm mt-1">Worldwide</h2>
+        </div>
+
+        <!-- Primary Call to Action -->
+        <button class="bg-white text-stone-950 px-10 py-4 rounded-full font-medium text-base hover:bg-stone-200 transition-all duration-300 shadow-[0_0_30px_rgba(255,255,255,0.1)]">
+            BOOK A VEHICLE
+        </button>
+
+        <!-- Secondary Action Link -->
+        <a href="#booking" class="mt-8 flex items-center gap-2 text-sm text-white/70 hover:text-white transition-colors uppercase font-medium tracking-wider group">
+            REQUEST CUSTOM ESTIMATE
+            <iconify-icon icon="solar:arrow-right-linear" width="20" class="group-hover:translate-x-1 transition-transform"></iconify-icon>
+        </a>
+
+        <!-- Location Selection Widget -->
+        <div class="mt-20 relative w-full max-w-md">
+            <div class="border border-white/10 rounded-[2.5rem] p-8 pb-10 flex flex-col items-center justify-center bg-stone-950/30 backdrop-blur-sm shadow-2xl">
+                
+                <!-- Stylized Location Icon container -->
+                <div class="w-16 h-16 rounded-full border border-dashed border-white/40 flex items-center justify-center mb-5 bg-black/20">
+                    <iconify-icon icon="solar:city-bold-duotone" width="32" class="text-white/90"></iconify-icon>
+                </div>
+                
+                <span class="text-base font-medium tracking-[0.2em] uppercase text-white/90">London</span>
+            </div>
+            
+            <!-- Navigation Arrow overlapping the border -->
+            <button class="absolute -right-5 top-1/2 -translate-y-1/2 w-12 h-12 bg-white text-stone-950 rounded-full flex items-center justify-center shadow-xl hover:bg-stone-200 transition-colors z-20" aria-label="Next Location">
+                <iconify-icon icon="solar:alt-arrow-right-bold-duotone" width="24"></iconify-icon>
+            </button>
+        </div>
+    </main>
+
+    <!-- Scrollable Content Layer -->
+    <div class="relative z-20 -mt-16 w-full flex flex-col">
+        <!-- SVG Curve acting as top border of the dark section -->
+        <svg class="w-full h-16 md:h-24 text-stone-900 block" preserveAspectRatio="none" viewBox="0 0 1440 74" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 24C480 -8 960 -8 1440 24V74H0V24Z" fill="currentColor"></path>
+        </svg>
+        
+        <!-- Intro & Trust Section -->
+        <div class="bg-stone-900 w-full pt-8 pb-32 flex flex-col items-center text-center">
+            <div class="px-6 mb-24">
+                <p class="text-xl md:text-2xl font-medium text-stone-400 uppercase tracking-[0.15em] mb-1">Est. 2018,</p>
+                <h3 class="text-4xl md:text-5xl font-semibold tracking-tight uppercase text-white/90">Excellence</h3>
+            </div>
+
+            <!-- Trust Logos -->
+            <div class="w-full max-w-7xl mx-auto px-6 pt-16 border-t border-white/5">
+                <p class="text-xs font-medium text-white/30 tracking-[0.2em] mb-12 uppercase">Corporate Partners</p>
+                <div class="flex flex-wrap justify-center items-center gap-12 md:gap-24">
+                    <img src="https://mcslimo.fr/wp-content/uploads/2023/04/uniformation.png" alt="Partner" class="h-6 object-contain brightness-0 invert opacity-30 hover:opacity-80 transition-opacity duration-500">
+                    <img src="https://mcslimo.fr/wp-content/uploads/2023/04/2560px-Prada-Logo.svg-1024x159-1.webp" alt="Partner" class="h-4 object-contain brightness-0 invert opacity-30 hover:opacity-80 transition-opacity duration-500">
+                    <img src="https://mcslimo.fr/wp-content/uploads/2023/04/1200px-Vaisala_logo.svg.png" alt="Partner" class="h-6 object-contain brightness-0 invert opacity-30 hover:opacity-80 transition-opacity duration-500">
+                    <img src="https://mcslimo.fr/wp-content/uploads/2023/04/ETSGlobal_logo.a83452a9.png" alt="Partner" class="h-8 object-contain brightness-0 invert opacity-30 hover:opacity-80 transition-opacity duration-500">
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Section -->
+        <div class="bg-stone-950 w-full py-32 flex flex-col items-center border-t border-white/5">
+            <div class="flex flex-col items-center mb-24 text-center px-6">
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight uppercase text-white drop-shadow-sm">Nos Services</h2>
+                <div class="h-0.5 w-16 bg-zinc-300 rounded-full opacity-60 mt-8"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto px-6 w-full">
+                <!-- Service Card 1 -->
+                <div class="border border-white/10 rounded-[2.5rem] p-4 pb-12 flex flex-col items-center bg-stone-900/40 backdrop-blur-sm shadow-2xl group hover:bg-stone-900/60 transition-colors duration-500">
+                    <div class="w-full aspect-[4/3] rounded-[2rem] overflow-hidden bg-black mb-10 relative">
+                        <img src="https://mcslimo.fr/wp-content/uploads/2025/01/MCS-Services-5.jpg" alt="Transferts" class="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity duration-700 group-hover:scale-105">
+                    </div>
+                    <h3 class="text-xl font-medium tracking-[0.15em] uppercase text-white/90 mb-5">Transferts</h3>
+                    <p class="text-sm text-white/50 text-center leading-relaxed px-4 font-light tracking-wide">
+                        Trajets à Paris depuis ou vers les gares ou aéroports parisiens, ou liaisons longue distance avec un confort absolu.
+                    </p>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="border border-white/10 rounded-[2.5rem] p-4 pb-12 flex flex-col items-center bg-stone-900/40 backdrop-blur-sm shadow-2xl group hover:bg-stone-900/60 transition-colors duration-500">
+                    <div class="w-full aspect-[4/3] rounded-[2rem] overflow-hidden bg-black mb-10 relative">
+                        <img src="https://mcslimo.fr/wp-content/uploads/2025/01/MCS-Services-4.jpg" alt="Mises à disposition" class="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity duration-700 group-hover:scale-105">
+                    </div>
+                    <h3 class="text-xl font-medium tracking-[0.15em] uppercase text-white/90 mb-5">Disposition</h3>
+                    <p class="text-sm text-white/50 text-center leading-relaxed px-4 font-light tracking-wide">
+                        Réservez votre chauffeur dédié. Le véhicule reste mobilisé pour vous conduire à vos différents rendez-vous successifs.
+                    </p>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="border border-white/10 rounded-[2.5rem] p-4 pb-12 flex flex-col items-center bg-stone-900/40 backdrop-blur-sm shadow-2xl group hover:bg-stone-900/60 transition-colors duration-500">
+                    <div class="w-full aspect-[4/3] rounded-[2rem] overflow-hidden bg-black mb-10 relative">
+                        <img src="https://mcslimo.fr/wp-content/uploads/2025/01/MCS-Services-8.jpg" alt="Accueil VIP" class="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity duration-700 group-hover:scale-105">
+                    </div>
+                    <h3 class="text-xl font-medium tracking-[0.15em] uppercase text-white/90 mb-5">Accueil VIP</h3>
+                    <p class="text-sm text-white/50 text-center leading-relaxed px-4 font-light tracking-wide">
+                        Accompagnement dès la porte de l'avion jusqu'au véhicule, incluant la gestion prioritaire de vos passages et bagages.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Choose Us / Process Section -->
+        <div class="bg-stone-900 w-full py-32 flex flex-col items-center border-t border-white/5">
+            <div class="flex flex-col items-center mb-20 text-center px-6">
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-full px-5 py-2 text-xs font-medium tracking-[0.2em] text-white/80 mb-8 shadow-xl uppercase">
+                    Notre Promesse
+                </div>
+                <h2 class="text-3xl md:text-5xl font-semibold tracking-tight uppercase text-white drop-shadow-sm">L'Excellence Absolue</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 max-w-7xl mx-auto px-6 w-full">
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-20 h-20 rounded-full border border-dashed border-white/30 flex items-center justify-center mb-8 bg-black/20 shadow-lg">
+                        <iconify-icon icon="solar:user-id-linear" width="32" class="text-white/80"></iconify-icon>
+                    </div>
+                    <h4 class="text-sm font-medium tracking-[0.15em] uppercase text-white/90 mb-4">Chauffeurs Experts</h4>
+                    <p class="text-sm text-white/50 leading-relaxed font-light tracking-wide max-w-[250px]">
+                        Plus de 10 ans d'expérience. Discrets, multilingues et formés à l'excellence.
+                    </p>
+                </div>
+
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-20 h-20 rounded-full border border-dashed border-white/30 flex items-center justify-center mb-8 bg-black/20 shadow-lg">
+                        <iconify-icon icon="solar:star-fall-linear" width="32" class="text-white/80"></iconify-icon>
+                    </div>
+                    <h4 class="text-sm font-medium tracking-[0.15em] uppercase text-white/90 mb-4">Haut de Gamme</h4>
+                    <p class="text-sm text-white/50 leading-relaxed font-light tracking-wide max-w-[250px]">
+                        Véhicules récents et luxueux, entretenus méticuleusement pour votre confort.
+                    </p>
+                </div>
+
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-20 h-20 rounded-full border border-dashed border-white/30 flex items-center justify-center mb-8 bg-black/20 shadow-lg">
+                        <iconify-icon icon="solar:calendar-mark-linear" width="32" class="text-white/80"></iconify-icon>
+                    </div>
+                    <h4 class="text-sm font-medium tracking-[0.15em] uppercase text-white/90 mb-4">Service 24/7</h4>
+                    <p class="text-sm text-white/50 leading-relaxed font-light tracking-wide max-w-[250px]">
+                        Une conciergerie disponible en permanence pour assurer vos déplacements à toute heure.
+                    </p>
+                </div>
+
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-20 h-20 rounded-full border border-dashed border-white/30 flex items-center justify-center mb-8 bg-black/20 shadow-lg">
+                        <iconify-icon icon="solar:history-linear" width="32" class="text-white/80"></iconify-icon>
+                    </div>
+                    <h4 class="text-sm font-medium tracking-[0.15em] uppercase text-white/90 mb-4">Ponctualité</h4>
+                    <p class="text-sm text-white/50 leading-relaxed font-light tracking-wide max-w-[250px]">
+                        Votre temps est précieux. Nos chauffeurs arrivent 15 minutes avant chaque prestation.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fleet Section -->
+        <div class="bg-stone-950 w-full py-32 flex flex-col items-center border-t border-white/5">
+            <div class="flex flex-col items-center mb-24 text-center px-6">
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight uppercase text-white drop-shadow-sm">Notre Flotte</h2>
+                <div class="h-0.5 w-16 bg-zinc-300 rounded-full opacity-60 mt-8"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 max-w-7xl mx-auto px-6 w-full">
+                <!-- Fleet Card 1 -->
+                <div class="border border-white/10 rounded-[2.5rem] p-8 flex flex-col items-center bg-stone-900/30 backdrop-blur-sm shadow-2xl relative overflow-hidden group">
+                    <span class="bg-white/5 border border-white/10 rounded-full px-5 py-2 text-xs font-medium tracking-[0.2em] uppercase text-white/80 mb-8">Business</span>
+                    <h3 class="text-3xl font-semibold tracking-tight uppercase text-white/90 mb-10">Classe E</h3>
+                    
+                    <div class="w-full aspect-[4/3] flex items-center justify-center mb-10">
+                        <img src="https://mcslimo.fr/wp-content/uploads/2023/04/eclass.png" alt="Classe E" class="w-full object-contain drop-shadow-[0_20px_40px_rgba(255,255,255,0.05)] group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    
+                    <div class="w-full grid grid-cols-2 gap-y-6 pt-8 border-t border-dashed border-white/10">
+                        <div class="flex items-center gap-3 justify-center">
+                            <iconify-icon icon="solar:users-group-rounded-linear" width="20" class="text-white/40"></iconify-icon>
+                            <span class="text-xs font-light tracking-[0.15em] uppercase text-white/60">3 Passagers</span>
+                        </div>
+                        <div class="flex items-center gap-3 justify-center">
+                            <iconify-icon icon="solar:case-minimalistic-linear" width="20" class="text-white/40"></iconify-icon>
+                            <span class="text-xs font-light tracking-[0.15em] uppercase text-white/60">3 Bagages</span>
+                        </div>
+                        <div class="flex items-center gap-3 justify-center">
+                            <iconify-icon icon="solar:wi-fi-router-linear" width="20" class="text-white/40"></iconify-icon>
+                            <span class="text-xs font-light tracking-[0.15em] uppercase text-white/60">Wi-Fi Inclus</span>
+                        </div>
+                        <div class="flex items-center gap-3 justify-center">
+                            <iconify-icon icon="solar:bottle-linear" width="20" class="text-white/40"></iconify-icon>
+                            <span class="text-xs font-light tracking-[0.15em] uppercase text-white/60">Boissons</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fleet Card 2 (Featured) -->
+                <div class="border border-white/20 rounded-[2.5rem] p-8 flex flex-col items-center bg-stone-800/40 backdrop-blur-md shadow-[0_0_50px_rgba(255,255,255,0.03)] relative overflow-hidden group">
+                    <!-- Subtle highlight on top -->
+                    <div class="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
+                    
+                    <span class="bg-white text-stone-950 rounded-full px-5 py-2 text-xs font-medium tracking-[0.2em] uppercase mb-8 shadow-lg">Premium</span>
+                    <h3 class="text-3xl font-semibold tracking-tight uppercase text-white/90 mb-10">Classe V</h3>
+                    
+                    <div class="w-full aspect-[4/3] flex items-center justify-center mb-10">
+                        <img src="https://mcslimo.fr/wp-content/uploads/2023/04/vclass.png" alt="Classe V" class="w-full object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.5)] group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    
+                    <div class="w-full grid grid-cols-2 gap-y-6 pt-8 border-t border-dashed border-white/20">
+                        <div class="flex items-center gap-3 justify-center">
+                            <iconify-icon icon="solar:users-group-rounded-linear" width="20" class="text-white/60"></iconify-icon>
+                            <span class="text-xs font-light tracking-[0.15em] uppercase text-white/80">7 Passagers</span>
+                        </div>
+                        <div class="flex items-center gap-3 justify-center">
+                            <iconify-icon icon="solar:case-minimalistic-linear" width="20" class="text-white/60"></iconify-icon>
+                            <span class="text-xs font-light tracking-[0.15em] uppercase text-white/80">7 Bagages</span>
+                        </div>
+                        <div class="flex items-center gap-3 justify-center">
+                            <iconify-icon icon="solar:wi-fi-router-linear" width="20" class="text-white/60"></iconify-icon>
+                            <span class="text-xs font-light tracking-[0.15em] uppercase text-white/80">Wi-Fi Inclus</span>
+                        </div>
+                        <div class="flex items-center gap-3 justify-center">
+                            <iconify-icon icon="solar:bottle-linear" width="20" class="text-white/60"></iconify-icon>
+                            <span class="text-xs font-light tracking-[0.15em] uppercase text-white/80">Boissons</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fleet Card 3 -->
+                <div class="border border-white/10 rounded-[2.5rem] p-8 flex flex-col items-center bg-stone-900/30 backdrop-blur-sm shadow-2xl relative overflow-hidden group">
+                    <span class="bg-white/5 border border-white/10 rounded-full px-5 py-2 text-xs font-medium tracking-[0.2em] uppercase text-white/80 mb-8">Luxe</span>
+                    <h3 class="text-3xl font-semibold tracking-tight uppercase text-white/90 mb-10">Classe S</h3>
+                    
+                    <div class="w-full aspect-[4/3] flex items-center justify-center mb-10">
+                        <img src="https://mcslimo.fr/wp-content/uploads/2023/04/sclass.png" alt="Classe S" class="w-full object-contain drop-shadow-[0_20px_40px_rgba(255,255,255,0.05)] group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    
+                    <div class="w-full grid grid-cols-2 gap-y-6 pt-8 border-t border-dashed border-white/10">
+                        <div class="flex items-center gap-3 justify-center">
+                            <iconify-icon icon="solar:users-group-rounded-linear" width="20" class="text-white/40"></iconify-icon>
+                            <span class="text-xs font-light tracking-[0.15em] uppercase text-white/60">3 Passagers</span>
+                        </div>
+                        <div class="flex items-center gap-3 justify-center">
+                            <iconify-icon icon="solar:case-minimalistic-linear" width="20" class="text-white/40"></iconify-icon>
+                            <span class="text-xs font-light tracking-[0.15em] uppercase text-white/60">3 Bagages</span>
+                        </div>
+                        <div class="flex items-center gap-3 justify-center">
+                            <iconify-icon icon="solar:wi-fi-router-linear" width="20" class="text-white/40"></iconify-icon>
+                            <span class="text-xs font-light tracking-[0.15em] uppercase text-white/60">Wi-Fi Inclus</span>
+                        </div>
+                        <div class="flex items-center gap-3 justify-center">
+                            <iconify-icon icon="solar:bottle-linear" width="20" class="text-white/40"></iconify-icon>
+                            <span class="text-xs font-light tracking-[0.15em] uppercase text-white/60">Boissons</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Booking / Estimate Form -->
+        <div id="booking" class="bg-stone-900 w-full py-32 flex flex-col items-center border-t border-white/5">
+            <div class="flex flex-col items-center mb-20 text-center px-6">
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight uppercase text-white drop-shadow-sm">Estimation Privée</h2>
+                <div class="h-0.5 w-16 bg-zinc-300 rounded-full opacity-60 mt-8"></div>
+            </div>
+
+            <div class="w-full max-w-4xl mx-auto px-6">
+                <div class="border border-white/10 rounded-[3rem] p-8 md:p-14 bg-stone-950/40 backdrop-blur-md shadow-2xl relative">
+                    <!-- Decorative Icon Container on Top -->
+                    <div class="absolute -top-10 left-1/2 -translate-x-1/2 w-20 h-20 rounded-full border border-dashed border-white/30 flex items-center justify-center bg-stone-900 shadow-xl">
+                        <iconify-icon icon="solar:letter-linear" width="32" class="text-white/80"></iconify-icon>
+                    </div>
+
+                    <form class="flex flex-col gap-8 mt-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div class="flex flex-col gap-3">
+                                <label class="text-[10px] font-medium text-white/50 tracking-[0.2em] uppercase ml-4">Départ</label>
+                                <div class="relative w-full">
+                                    <div class="absolute inset-y-0 left-6 flex items-center pointer-events-none">
+                                        <iconify-icon icon="solar:map-point-linear" width="20" class="text-white/40"></iconify-icon>
+                                    </div>
+                                    <input type="text" placeholder="Aéroport CDG, Paris..." class="w-full bg-black/20 border border-white/10 rounded-full pl-16 pr-6 py-5 text-sm text-white placeholder:text-white/30 outline-none focus:border-white/40 focus:bg-black/40 transition-all font-light tracking-wide">
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3">
+                                <label class="text-[10px] font-medium text-white/50 tracking-[0.2em] uppercase ml-4">Arrivée</label>
+                                <div class="relative w-full">
+                                    <div class="absolute inset-y-0 left-6 flex items-center pointer-events-none">
+                                        <iconify-icon icon="solar:routing-2-linear" width="20" class="text-white/40"></iconify-icon>
+                                    </div>
+                                    <input type="text" placeholder="Hôtel Ritz, Paris..." class="w-full bg-black/20 border border-white/10 rounded-full pl-16 pr-6 py-5 text-sm text-white placeholder:text-white/30 outline-none focus:border-white/40 focus:bg-black/40 transition-all font-light tracking-wide">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div class="flex flex-col gap-3">
+                                <label class="text-[10px] font-medium text-white/50 tracking-[0.2em] uppercase ml-4">Date</label>
+                                <input type="date" class="w-full bg-black/20 border border-white/10 rounded-full px-6 py-5 text-sm text-white outline-none focus:border-white/40 focus:bg-black/40 transition-all font-light tracking-wide [color-scheme:dark]">
+                            </div>
+                            <div class="flex flex-col gap-3">
+                                <label class="text-[10px] font-medium text-white/50 tracking-[0.2em] uppercase ml-4">Heure</label>
+                                <input type="time" class="w-full bg-black/20 border border-white/10 rounded-full px-6 py-5 text-sm text-white outline-none focus:border-white/40 focus:bg-black/40 transition-all font-light tracking-wide [color-scheme:dark]">
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col gap-3">
+                            <label class="text-[10px] font-medium text-white/50 tracking-[0.2em] uppercase ml-4">Véhicule Exigé</label>
+                            <div class="relative w-full">
+                                <div class="absolute inset-y-0 left-6 flex items-center pointer-events-none">
+                                    <iconify-icon icon="solar:steering-wheel-linear" width="20" class="text-white/40"></iconify-icon>
+                                </div>
+                                <select class="w-full bg-black/20 border border-white/10 rounded-full pl-16 pr-14 py-5 text-sm text-white appearance-none outline-none focus:border-white/40 focus:bg-black/40 transition-all font-light tracking-widest uppercase cursor-pointer">
+                                    <option value="" disabled selected class="bg-stone-900 text-white/50">Sélectionner Une Catégorie</option>
+                                    <option value="e" class="bg-stone-900">Business (Classe E) - 3 Pax</option>
+                                    <option value="v" class="bg-stone-900">Premium (Classe V) - 7 Pax</option>
+                                    <option value="s" class="bg-stone-900">Luxe (Classe S) - 3 Pax</option>
+                                </select>
+                                <div class="absolute inset-y-0 right-6 flex items-center pointer-events-none">
+                                    <iconify-icon icon="solar:alt-arrow-down-linear" width="20" class="text-white/40"></iconify-icon>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-6">
+                            <button type="button" class="w-full bg-white text-stone-950 px-10 py-6 rounded-full font-medium text-sm hover:bg-stone-200 transition-all duration-300 shadow-[0_0_30px_rgba(255,255,255,0.1)] uppercase tracking-widest flex items-center justify-center gap-3">
+                                Envoyer La Demande
+                                <iconify-icon icon="solar:arrow-right-linear" width="20"></iconify-icon>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-stone-950 pt-24 pb-12 border-t border-white/5 w-full">
+            <div class="max-w-7xl mx-auto px-6 w-full flex flex-col items-center">
+                
+                <div class="flex flex-col items-center mb-16">
+                    <!-- Custom Abstract Logo Graphic -->
+                    <div class="flex items-end gap-1 mb-2 h-6 opacity-70">
+                        <div class="w-1 h-5 bg-white rounded-t-sm"></div>
+                        <div class="w-1 h-3 bg-white/60 rounded-t-sm"></div>
+                        <div class="w-1 h-6 bg-white rounded-t-sm"></div>
+                        <div class="w-1 h-4 bg-white/60 rounded-t-sm"></div>
+                        <div class="w-1 h-5 bg-white rounded-t-sm"></div>
+                    </div>
+                    <h1 class="text-xl font-medium tracking-[0.25em] uppercase text-white/70">Luxura</h1>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-x-12 gap-y-6 mb-20 text-xs font-medium tracking-[0.15em] uppercase text-white/50">
+                    <a href="#" class="hover:text-white transition-colors">Services</a>
+                    <a href="#" class="hover:text-white transition-colors">La Flotte</a>
+                    <a href="#" class="hover:text-white transition-colors">L'Agence</a>
+                    <a href="#" class="hover:text-white transition-colors">Contact</a>
+                </div>
+
+                <div class="w-full h-px bg-white/5 mb-12 relative flex items-center justify-center">
+                    <div class="px-6 bg-stone-950 flex gap-4 absolute">
+                        <a href="#" class="w-12 h-12 rounded-full border border-dashed border-white/20 flex items-center justify-center text-white/50 hover:text-white hover:border-white/50 transition-all bg-stone-950">
+                            <iconify-icon icon="solar:letter-linear" width="20"></iconify-icon>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full border border-dashed border-white/20 flex items-center justify-center text-white/50 hover:text-white hover:border-white/50 transition-all bg-stone-950">
+                            <iconify-icon icon="solar:phone-calling-linear" width="20"></iconify-icon>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full border border-dashed border-white/20 flex items-center justify-center text-white/50 hover:text-white hover:border-white/50 transition-all bg-stone-950">
+                            <iconify-icon icon="solar:map-point-linear" width="20"></iconify-icon>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center justify-between w-full text-[10px] text-white/30 uppercase tracking-[0.2em] mt-8 gap-4 text-center">
+                    <p>Luxura © 2024. All Rights Reserved.</p>
+                    <div class="flex gap-8">
+                        <a href="#" class="hover:text-white/60 transition-colors">Legal</a>
+                        <a href="#" class="hover:text-white/60 transition-colors">Privacy Policy</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Floating Chat Action Button -->
+    <div class="fixed bottom-6 left-6 z-50 flex items-center gap-4 pointer-events-none">
+        
+        <!-- Primary Action Icon -->
+        <button class="w-14 h-14 bg-emerald-600 rounded-full flex items-center justify-center shadow-lg shadow-emerald-900/50 text-white pointer-events-auto hover:bg-emerald-500 transition-colors shrink-0 border border-emerald-400/20">
+             <iconify-icon icon="solar:phone-calling-bold-duotone" width="28"></iconify-icon>
+        </button>
+        
+        <!-- Chat Bubble Context -->
+        <div class="bg-white text-stone-950 px-4 py-3 rounded-xl shadow-2xl pointer-events-auto max-w-[220px] relative border border-white/50 hidden md:block">
+            <!-- Left pointing CSS triangle -->
+            <div class="absolute top-1/2 -left-2 -translate-y-1/2 w-0 h-0 border-y-[6px] border-y-transparent border-r-[8px] border-r-white drop-shadow-[-2px_0_2px_rgba(0,0,0,0.05)]"></div>
+            <p class="text-sm font-medium leading-snug">Luxura desk is ready to assist you</p>
+        </div>
+    </div>
+
+</body>
+</html>
